@@ -1,0 +1,25 @@
+<Layouts.app flash={@flash}>
+  <.header>
+    Content {@content.id}
+    <:subtitle>This is a content record from your database.</:subtitle>
+    <:actions>
+      <.button navigate={~p"/blog/contents"}>
+        <.icon name="hero-arrow-left" />
+      </.button>
+      <.button variant="primary" navigate={~p"/blog/contents/#{@content}/edit?return_to=show"}>
+        <.icon name="hero-pencil-square" /> Edit content
+      </.button>
+    </:actions>
+  </.header>
+
+  <.list>
+    <:item title="Title">{@content.title}</:item>
+    <:item title="Body">{@content.body}</:item>
+    <:item title="Views">{@content.views}</:item>
+    <:item title="Views">
+    <%= if @content.category do %>
+        <%= @content.category.title %>
+    <% end %>
+    </:item>
+  </.list>
+</Layouts.app>

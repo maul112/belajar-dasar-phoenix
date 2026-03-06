@@ -1,0 +1,2554 @@
+{
+  "version": "1.0.0",
+  "timestamp": 1772675510014,
+  "workspaceRoot": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix",
+  "registries": {
+    "components": {
+      "components": [
+        [
+          "__phoenix_builtins__",
+          [
+            {
+              "name": "link",
+              "moduleName": "Phoenix.Component",
+              "filePath": "c:\\Users\\ardic\\.vscode\\extensions\\onsever.phoenix-pulse-1.3.0\\node_modules\\@phoenix-pulse\\language-server\\resources\\phoenix_component_builtins.ex",
+              "line": 1,
+              "doc": "Phoenix.Component.link/1 – Generates an anchor tag that supports LiveView-aware navigation.",
+              "attributes": [
+                {
+                  "name": "navigate",
+                  "type": "string",
+                  "required": false,
+                  "doc": "Use VerifiedRoutes: `navigate={~p\"/path\"}`"
+                },
+                {
+                  "name": "patch",
+                  "type": "string",
+                  "required": false,
+                  "doc": "Use VerifiedRoutes: `patch={~p\"/path\"}`"
+                },
+                {
+                  "name": "href",
+                  "type": "string",
+                  "required": false,
+                  "doc": "External/legacy target. Prefer `navigate`/`patch` with VerifiedRoutes."
+                },
+                {
+                  "name": "method",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "class",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "replace",
+                  "type": "boolean",
+                  "required": false
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": true,
+                  "attributes": []
+                }
+              ]
+            },
+            {
+              "name": "live_patch",
+              "moduleName": "Phoenix.Component",
+              "filePath": "c:\\Users\\ardic\\.vscode\\extensions\\onsever.phoenix-pulse-1.3.0\\node_modules\\@phoenix-pulse\\language-server\\resources\\phoenix_component_builtins.ex",
+              "line": 1,
+              "doc": "Phoenix.Component.live_patch/1 – Generates a patch navigation link within the same LiveView.",
+              "attributes": [
+                {
+                  "name": "patch",
+                  "type": "string",
+                  "required": true,
+                  "doc": "Use VerifiedRoutes: `patch={~p\"/path\"}`"
+                },
+                {
+                  "name": "class",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "replace",
+                  "type": "boolean",
+                  "required": false
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": true,
+                  "attributes": []
+                }
+              ]
+            },
+            {
+              "name": "live_redirect",
+              "moduleName": "Phoenix.Component",
+              "filePath": "c:\\Users\\ardic\\.vscode\\extensions\\onsever.phoenix-pulse-1.3.0\\node_modules\\@phoenix-pulse\\language-server\\resources\\phoenix_component_builtins.ex",
+              "line": 1,
+              "doc": "Phoenix.Component.live_redirect/1 – Generates a redirect navigation link to another LiveView or controller.",
+              "attributes": [
+                {
+                  "name": "navigate",
+                  "type": "string",
+                  "required": true,
+                  "doc": "Use VerifiedRoutes: `navigate={~p\"/path\"}`"
+                },
+                {
+                  "name": "class",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "replace",
+                  "type": "boolean",
+                  "required": false
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": true,
+                  "attributes": []
+                }
+              ]
+            },
+            {
+              "name": "live_component",
+              "moduleName": "Phoenix.Component",
+              "filePath": "c:\\Users\\ardic\\.vscode\\extensions\\onsever.phoenix-pulse-1.3.0\\node_modules\\@phoenix-pulse\\language-server\\resources\\phoenix_component_builtins.ex",
+              "line": 1,
+              "doc": "Phoenix.Component.live_component/1 – Embeds a stateful LiveComponent from HEEx.",
+              "attributes": [
+                {
+                  "name": "module",
+                  "type": "module",
+                  "required": true,
+                  "doc": "LiveComponent module (e.g., `module={MyAppWeb.ModalComponent}`)."
+                },
+                {
+                  "name": "id",
+                  "type": "string",
+                  "required": true
+                },
+                {
+                  "name": ":for",
+                  "type": "any",
+                  "required": false
+                },
+                {
+                  "name": ":let",
+                  "type": "any",
+                  "required": false
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": false,
+                  "attributes": []
+                }
+              ]
+            },
+            {
+              "name": "form",
+              "moduleName": "Phoenix.Component",
+              "filePath": "c:\\Users\\ardic\\.vscode\\extensions\\onsever.phoenix-pulse-1.3.0\\node_modules\\@phoenix-pulse\\language-server\\resources\\phoenix_component_builtins.ex",
+              "line": 1,
+              "doc": "Phoenix.Component.form/1 – Renders a HEEx form with support for :let assigns and action attributes.",
+              "attributes": [
+                {
+                  "name": "for",
+                  "type": "any",
+                  "required": true
+                },
+                {
+                  "name": "as",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "id",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "action",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "method",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "phx-submit",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "phx-change",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": ":let",
+                  "type": "any",
+                  "required": false
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": true,
+                  "attributes": []
+                },
+                {
+                  "name": "actions",
+                  "required": false,
+                  "attributes": []
+                }
+              ]
+            },
+            {
+              "name": "inputs_for",
+              "moduleName": "Phoenix.Component",
+              "filePath": "c:\\Users\\ardic\\.vscode\\extensions\\onsever.phoenix-pulse-1.3.0\\node_modules\\@phoenix-pulse\\language-server\\resources\\phoenix_component_builtins.ex",
+              "line": 1,
+              "doc": "Phoenix.Component.inputs_for/1 – Iterates nested inputs for associations or embeds within a parent form.",
+              "attributes": [
+                {
+                  "name": "field",
+                  "type": "any",
+                  "required": true,
+                  "doc": "Form field or association (e.g., `field={f[:addresses]}`)."
+                },
+                {
+                  "name": ":let",
+                  "type": "any",
+                  "required": true,
+                  "doc": "Binding for the nested form (e.g., `:let={address_form}`)."
+                },
+                {
+                  "name": "for",
+                  "type": "any",
+                  "required": false,
+                  "doc": "Explicit changeset/source for the nested inputs."
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": true,
+                  "attributes": []
+                }
+              ]
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\layouts.ex",
+          [
+            {
+              "name": "app",
+              "moduleName": "BelajarPhoenixWeb.Layouts",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\layouts.ex",
+              "line": 36,
+              "attributes": [
+                {
+                  "name": "flash",
+                  "type": "map",
+                  "rawType": ":map",
+                  "required": true,
+                  "doc": "the map of flash messages"
+                },
+                {
+                  "name": "current_scope",
+                  "type": "map",
+                  "rawType": ":map",
+                  "required": false
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": true,
+                  "attributes": []
+                }
+              ]
+            },
+            {
+              "name": "flash_group",
+              "moduleName": "BelajarPhoenixWeb.Layouts",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\layouts.ex",
+              "line": 85,
+              "attributes": [
+                {
+                  "name": "flash",
+                  "type": "map",
+                  "rawType": ":map",
+                  "required": true,
+                  "doc": "the map of flash messages"
+                },
+                {
+                  "name": "id",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": false,
+                  "default": "\"flash-group\"",
+                  "doc": "the optional id of flash container"
+                }
+              ],
+              "slots": []
+            },
+            {
+              "name": "theme_toggle",
+              "moduleName": "BelajarPhoenixWeb.Layouts",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\layouts.ex",
+              "line": 123,
+              "attributes": [],
+              "slots": []
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+          [
+            {
+              "name": "flash",
+              "moduleName": "BelajarPhoenixWeb.CoreComponents",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+              "line": 50,
+              "attributes": [
+                {
+                  "name": "id",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": false,
+                  "doc": "the optional id of flash container"
+                },
+                {
+                  "name": "flash",
+                  "type": "map",
+                  "rawType": ":map",
+                  "required": false,
+                  "default": "%{}",
+                  "doc": "the map of flash messages to display"
+                },
+                {
+                  "name": "title",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": false,
+                  "default": "nil"
+                },
+                {
+                  "name": "kind",
+                  "type": "atom",
+                  "rawType": ":atom",
+                  "required": false,
+                  "values": [
+                    "info",
+                    "error"
+                  ],
+                  "doc": "used for styling and flash lookup"
+                },
+                {
+                  "name": "rest",
+                  "type": "global",
+                  "rawType": ":global",
+                  "required": false,
+                  "doc": "the arbitrary HTML attributes to add to the flash container"
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": false,
+                  "attributes": [],
+                  "doc": "the optional inner block that renders the flash message"
+                }
+              ]
+            },
+            {
+              "name": "button",
+              "moduleName": "BelajarPhoenixWeb.CoreComponents",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+              "line": 96,
+              "attributes": [
+                {
+                  "name": "rest",
+                  "type": "global",
+                  "rawType": ":global",
+                  "required": false
+                },
+                {
+                  "name": "class",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": false
+                },
+                {
+                  "name": "variant",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": false
+                }
+              ],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": true,
+                  "attributes": []
+                }
+              ]
+            },
+            {
+              "name": "input",
+              "moduleName": "BelajarPhoenixWeb.CoreComponents",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+              "line": 181,
+              "attributes": [
+                {
+                  "name": "options",
+                  "type": "list",
+                  "rawType": ":list",
+                  "required": false,
+                  "doc": "the options to pass to Phoenix.HTML.Form.options_for_select/2"
+                },
+                {
+                  "name": "multiple",
+                  "type": "boolean",
+                  "rawType": ":boolean",
+                  "required": false,
+                  "default": "false",
+                  "doc": "the multiple flag for select inputs"
+                },
+                {
+                  "name": "class",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": false,
+                  "default": "nil",
+                  "doc": "the input class to use over defaults"
+                },
+                {
+                  "name": "error_class",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": false,
+                  "default": "nil",
+                  "doc": "the input error class to use over defaults"
+                },
+                {
+                  "name": "rest",
+                  "type": "global",
+                  "rawType": ":global",
+                  "required": false
+                }
+              ],
+              "slots": []
+            },
+            {
+              "name": "error",
+              "moduleName": "BelajarPhoenixWeb.CoreComponents",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+              "line": 273,
+              "attributes": [],
+              "slots": []
+            },
+            {
+              "name": "header",
+              "moduleName": "BelajarPhoenixWeb.CoreComponents",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+              "line": 289,
+              "attributes": [],
+              "slots": [
+                {
+                  "name": "inner_block",
+                  "required": true,
+                  "attributes": []
+                },
+                {
+                  "name": "subtitle",
+                  "required": false,
+                  "attributes": []
+                },
+                {
+                  "name": "actions",
+                  "required": false,
+                  "attributes": []
+                }
+              ]
+            },
+            {
+              "name": "table",
+              "moduleName": "BelajarPhoenixWeb.CoreComponents",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+              "line": 330,
+              "attributes": [
+                {
+                  "name": "id",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": true
+                },
+                {
+                  "name": "rows",
+                  "type": "list",
+                  "rawType": ":list",
+                  "required": true
+                },
+                {
+                  "name": "row_id",
+                  "type": "any",
+                  "rawType": ":any",
+                  "required": false,
+                  "default": "nil",
+                  "doc": "the function for generating the row id"
+                },
+                {
+                  "name": "row_click",
+                  "type": "any",
+                  "rawType": ":any",
+                  "required": false,
+                  "default": "nil",
+                  "doc": "the function for handling phx-click on each row"
+                },
+                {
+                  "name": "row_item",
+                  "type": "any",
+                  "rawType": ":any",
+                  "required": false
+                }
+              ],
+              "slots": [
+                {
+                  "name": "col",
+                  "required": true,
+                  "attributes": [
+                    {
+                      "name": "label",
+                      "type": "string",
+                      "rawType": ":string",
+                      "required": false
+                    }
+                  ]
+                },
+                {
+                  "name": "action",
+                  "required": false,
+                  "attributes": [],
+                  "doc": "the slot for showing user actions in the last table column"
+                }
+              ]
+            },
+            {
+              "name": "list",
+              "moduleName": "BelajarPhoenixWeb.CoreComponents",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+              "line": 382,
+              "attributes": [],
+              "slots": [
+                {
+                  "name": "item",
+                  "required": true,
+                  "attributes": [
+                    {
+                      "name": "title",
+                      "type": "string",
+                      "rawType": ":string",
+                      "required": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "icon",
+              "moduleName": "BelajarPhoenixWeb.CoreComponents",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex",
+              "line": 416,
+              "attributes": [
+                {
+                  "name": "name",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": true
+                },
+                {
+                  "name": "class",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": false,
+                  "default": "\"size-4\""
+                }
+              ],
+              "slots": []
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html.ex",
+          []
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\error_html.ex",
+          []
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html.ex",
+          []
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html.ex",
+          [
+            {
+              "name": "kepala",
+              "moduleName": "BelajarPhoenixWeb.PageHTML",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html.ex",
+              "line": 12,
+              "attributes": [
+                {
+                  "name": "message",
+                  "type": "string",
+                  "rawType": ":string",
+                  "required": true
+                }
+              ],
+              "slots": []
+            }
+          ]
+        ]
+      ],
+      "fileHashes": {
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\layouts.ex": "26ae29e14be14c70c7b2d211b161a8f63a2335e4",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\components\\core_components.ex": "cc338c760dc08e42af5b7f04974d42b5bcbfb730",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html.ex": "dbe6a75f9499f2cbd94a1afeaf1ad2a378e87a90",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\error_html.ex": "0067b873f2e5068c6a0ecd582ba66cf21f1a7ca8",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html.ex": "992d7f7e7100bb5cc8f9bad817bc8284f21d0053",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html.ex": "b83765df5815dd00c79741bf2de2d1523b5108cf"
+      },
+      "workspaceRoot": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix"
+    },
+    "schemas": {
+      "schemas": [
+        [
+          "BelajarPhoenix.Accounts.User",
+          {
+            "moduleName": "BelajarPhoenix.Accounts.User",
+            "tableName": "users",
+            "fields": [
+              {
+                "name": "id",
+                "type": "id"
+              },
+              {
+                "name": "name",
+                "type": "string"
+              },
+              {
+                "name": "email",
+                "type": "string"
+              },
+              {
+                "name": "age",
+                "type": "integer"
+              },
+              {
+                "name": "inserted_at",
+                "type": "naive_datetime"
+              },
+              {
+                "name": "updated_at",
+                "type": "naive_datetime"
+              }
+            ],
+            "associations": {},
+            "associationsDetailed": [],
+            "aliases": {},
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\accounts\\user.ex",
+            "line": 5
+          }
+        ],
+        [
+          "BelajarPhoenix.Blog.Post",
+          {
+            "moduleName": "BelajarPhoenix.Blog.Post",
+            "tableName": "posts",
+            "fields": [
+              {
+                "name": "id",
+                "type": "id"
+              },
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "body",
+                "type": "string"
+              },
+              {
+                "name": "inserted_at",
+                "type": "naive_datetime"
+              },
+              {
+                "name": "updated_at",
+                "type": "naive_datetime"
+              }
+            ],
+            "associations": {},
+            "associationsDetailed": [],
+            "aliases": {},
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\blog\\post.ex",
+            "line": 5
+          }
+        ],
+        [
+          "BelajarPhoenix.Blog.Content",
+          {
+            "moduleName": "BelajarPhoenix.Blog.Content",
+            "tableName": "contents",
+            "fields": [
+              {
+                "name": "id",
+                "type": "id"
+              },
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "body",
+                "type": "string"
+              },
+              {
+                "name": "views",
+                "type": "integer"
+              },
+              {
+                "name": "inserted_at",
+                "type": "naive_datetime"
+              },
+              {
+                "name": "updated_at",
+                "type": "naive_datetime"
+              }
+            ],
+            "associations": {},
+            "associationsDetailed": [],
+            "aliases": {},
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\blog\\content.ex",
+            "line": 5
+          }
+        ],
+        [
+          "BelajarPhoenix.Note",
+          {
+            "moduleName": "BelajarPhoenix.Note",
+            "tableName": "notes",
+            "fields": [
+              {
+                "name": "id",
+                "type": "id"
+              },
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "description",
+                "type": "string"
+              },
+              {
+                "name": "inserted_at",
+                "type": "naive_datetime"
+              },
+              {
+                "name": "updated_at",
+                "type": "naive_datetime"
+              }
+            ],
+            "associations": {},
+            "associationsDetailed": [],
+            "aliases": {},
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\note.ex",
+            "line": 5
+          }
+        ]
+      ],
+      "schemasByFile": [
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\accounts\\user.ex",
+          [
+            {
+              "moduleName": "BelajarPhoenix.Accounts.User",
+              "tableName": "users",
+              "fields": [
+                {
+                  "name": "id",
+                  "type": "id"
+                },
+                {
+                  "name": "name",
+                  "type": "string"
+                },
+                {
+                  "name": "email",
+                  "type": "string"
+                },
+                {
+                  "name": "age",
+                  "type": "integer"
+                },
+                {
+                  "name": "inserted_at",
+                  "type": "naive_datetime"
+                },
+                {
+                  "name": "updated_at",
+                  "type": "naive_datetime"
+                }
+              ],
+              "associations": {},
+              "associationsDetailed": [],
+              "aliases": {},
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\accounts\\user.ex",
+              "line": 5
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\blog\\post.ex",
+          [
+            {
+              "moduleName": "BelajarPhoenix.Blog.Post",
+              "tableName": "posts",
+              "fields": [
+                {
+                  "name": "id",
+                  "type": "id"
+                },
+                {
+                  "name": "title",
+                  "type": "string"
+                },
+                {
+                  "name": "body",
+                  "type": "string"
+                },
+                {
+                  "name": "inserted_at",
+                  "type": "naive_datetime"
+                },
+                {
+                  "name": "updated_at",
+                  "type": "naive_datetime"
+                }
+              ],
+              "associations": {},
+              "associationsDetailed": [],
+              "aliases": {},
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\blog\\post.ex",
+              "line": 5
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\blog\\content.ex",
+          [
+            {
+              "moduleName": "BelajarPhoenix.Blog.Content",
+              "tableName": "contents",
+              "fields": [
+                {
+                  "name": "id",
+                  "type": "id"
+                },
+                {
+                  "name": "title",
+                  "type": "string"
+                },
+                {
+                  "name": "body",
+                  "type": "string"
+                },
+                {
+                  "name": "views",
+                  "type": "integer"
+                },
+                {
+                  "name": "inserted_at",
+                  "type": "naive_datetime"
+                },
+                {
+                  "name": "updated_at",
+                  "type": "naive_datetime"
+                }
+              ],
+              "associations": {},
+              "associationsDetailed": [],
+              "aliases": {},
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\blog\\content.ex",
+              "line": 5
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\note.ex",
+          [
+            {
+              "moduleName": "BelajarPhoenix.Note",
+              "tableName": "notes",
+              "fields": [
+                {
+                  "name": "id",
+                  "type": "id"
+                },
+                {
+                  "name": "title",
+                  "type": "string"
+                },
+                {
+                  "name": "description",
+                  "type": "string"
+                },
+                {
+                  "name": "inserted_at",
+                  "type": "naive_datetime"
+                },
+                {
+                  "name": "updated_at",
+                  "type": "naive_datetime"
+                }
+              ],
+              "associations": {},
+              "associationsDetailed": [],
+              "aliases": {},
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\note.ex",
+              "line": 5
+            }
+          ]
+        ]
+      ],
+      "fileHashes": {
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\accounts\\user.ex": "c14a9a0bfde35c4678df5ed8ec5822df51ac713d",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\blog\\post.ex": "0a916a482fcb74980c2ccdbfd44702aca567d375",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\blog\\content.ex": "f61487ab92d813cd7d5ef9a80901151eafd726f7",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix\\note.ex": "ab83131fdc48b9ed97c13fee4b0482847e7e51c8"
+      },
+      "workspaceRoot": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix"
+    },
+    "events": {
+      "events": [
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\index.ex",
+          [
+            {
+              "name": "delete",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\index.ex",
+              "moduleName": "BelajarPhoenixWeb.PostLive.Index",
+              "line": 54,
+              "params": "%{\"id\" => id}",
+              "kind": "handle_event",
+              "clause": "def handle_event(\"delete\", %{\"id\" => id}, socket) do",
+              "nameKind": "string"
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\form.ex",
+          [
+            {
+              "name": "validate",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\form.ex",
+              "moduleName": "BelajarPhoenixWeb.PostLive.Form",
+              "line": 58,
+              "params": "%{\"post\" => post_params}",
+              "kind": "handle_event",
+              "clause": "def handle_event(\"validate\", %{\"post\" => post_params}, socket) do",
+              "nameKind": "string"
+            },
+            {
+              "name": "save",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\form.ex",
+              "moduleName": "BelajarPhoenixWeb.PostLive.Form",
+              "line": 63,
+              "params": "%{\"post\" => post_params}",
+              "kind": "handle_event",
+              "clause": "def handle_event(\"save\", %{\"post\" => post_params}, socket) do",
+              "nameKind": "string"
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\show.ex",
+          []
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\thermostat_live.ex",
+          [
+            {
+              "name": "inc_temperature",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\thermostat_live.ex",
+              "moduleName": "BelajarPhoenixWeb.ThermostatLive",
+              "line": 45,
+              "params": "_params",
+              "kind": "handle_event",
+              "clause": "def handle_event(\"inc_temperature\", _params, socket) do",
+              "nameKind": "string"
+            },
+            {
+              "name": "dec_temperature",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\thermostat_live.ex",
+              "moduleName": "BelajarPhoenixWeb.ThermostatLive",
+              "line": 49,
+              "params": "_params",
+              "kind": "handle_event",
+              "clause": "def handle_event(\"dec_temperature\", _params, socket) do",
+              "nameKind": "string"
+            }
+          ]
+        ]
+      ],
+      "fileHashes": {
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\index.ex": "42e4cb0b01b7d3dd9dc94bfc121471e302627428",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\form.ex": "3091ac624455ecc8e9ccb2e820b5cbec4635a0f1",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\show.ex": "338e7b3f65eb2cceb7298c92fd1c2a567965aea1",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\thermostat_live.ex": "79a0a49157eb9337461b5c083b0d7de7024984be"
+      },
+      "workspaceRoot": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix"
+    },
+    "routes": {
+      "routes": [
+        {
+          "verb": "GET",
+          "path": "/",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 20,
+          "controller": "PageController",
+          "action": "home",
+          "helperBase": "root",
+          "params": [],
+          "isResource": false,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/users",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 21,
+          "controller": "UserController",
+          "action": "index",
+          "helperBase": "user",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/users/new",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 21,
+          "controller": "UserController",
+          "action": "new",
+          "helperBase": "user",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "POST",
+          "path": "/users",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 21,
+          "controller": "UserController",
+          "action": "create",
+          "helperBase": "user",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/users/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 21,
+          "controller": "UserController",
+          "action": "show",
+          "helperBase": "user",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/users/:id/edit",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 21,
+          "controller": "UserController",
+          "action": "edit",
+          "helperBase": "user",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "PATCH",
+          "path": "/users/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 21,
+          "controller": "UserController",
+          "action": "update",
+          "helperBase": "user",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "PUT",
+          "path": "/users/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 21,
+          "controller": "UserController",
+          "action": "update",
+          "helperBase": "user",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "DELETE",
+          "path": "/users/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 21,
+          "controller": "UserController",
+          "action": "delete",
+          "helperBase": "user",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/contents",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 22,
+          "controller": "PostController",
+          "action": "index",
+          "helperBase": "content",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/contents/new",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 22,
+          "controller": "PostController",
+          "action": "new",
+          "helperBase": "content",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "POST",
+          "path": "/contents",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 22,
+          "controller": "PostController",
+          "action": "create",
+          "helperBase": "content",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/contents/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 22,
+          "controller": "PostController",
+          "action": "show",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/contents/:id/edit",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 22,
+          "controller": "PostController",
+          "action": "edit",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "PATCH",
+          "path": "/contents/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 22,
+          "controller": "PostController",
+          "action": "update",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "PUT",
+          "path": "/contents/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 22,
+          "controller": "PostController",
+          "action": "update",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "DELETE",
+          "path": "/contents/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 22,
+          "controller": "PostController",
+          "action": "delete",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/page/:message",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 23,
+          "controller": "PageController",
+          "action": "index",
+          "helperBase": "page",
+          "params": [
+            "message"
+          ],
+          "isResource": false,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "LIVE",
+          "path": "/posts",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 25,
+          "liveModule": "PostLive.Index",
+          "liveAction": "Index",
+          "helperBase": "post",
+          "params": [],
+          "isResource": false,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "LIVE",
+          "path": "/posts/new",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 26,
+          "liveModule": "PostLive.Form",
+          "liveAction": "Form",
+          "helperBase": "post_new",
+          "params": [],
+          "isResource": false,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "LIVE",
+          "path": "/posts/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 27,
+          "liveModule": "PostLive.Show",
+          "liveAction": "Show",
+          "helperBase": "post",
+          "params": [
+            "id"
+          ],
+          "isResource": false,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "LIVE",
+          "path": "/posts/:id/edit",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 28,
+          "liveModule": "PostLive.Form",
+          "liveAction": "Form",
+          "helperBase": "post_edit",
+          "params": [
+            "id"
+          ],
+          "isResource": false,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "LIVE",
+          "path": "/thermostat",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 29,
+          "liveModule": "ThermostatLive",
+          "helperBase": "thermostat",
+          "params": [],
+          "isResource": false,
+          "pipeline": "browser"
+        },
+        {
+          "verb": "GET",
+          "path": "/auth/:provider",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 35,
+          "controller": "AuthController",
+          "action": "request",
+          "helperBase": "root",
+          "params": [
+            "provider"
+          ],
+          "isResource": false,
+          "pipeline": "browser",
+          "scopePath": "/auth"
+        },
+        {
+          "verb": "GET",
+          "path": "/auth/:provider/callback",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 36,
+          "controller": "AuthController",
+          "action": "callback",
+          "helperBase": "callback",
+          "params": [
+            "provider"
+          ],
+          "isResource": false,
+          "pipeline": "browser",
+          "scopePath": "/auth"
+        },
+        {
+          "verb": "GET",
+          "path": "/blog/contents",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 41,
+          "controller": "ContentController",
+          "action": "index",
+          "helperBase": "content",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser",
+          "scopePath": "/blog"
+        },
+        {
+          "verb": "GET",
+          "path": "/blog/contents/new",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 41,
+          "controller": "ContentController",
+          "action": "new",
+          "helperBase": "content",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser",
+          "scopePath": "/blog"
+        },
+        {
+          "verb": "POST",
+          "path": "/blog/contents",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 41,
+          "controller": "ContentController",
+          "action": "create",
+          "helperBase": "content",
+          "params": [],
+          "isResource": true,
+          "pipeline": "browser",
+          "scopePath": "/blog"
+        },
+        {
+          "verb": "GET",
+          "path": "/blog/contents/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 41,
+          "controller": "ContentController",
+          "action": "show",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser",
+          "scopePath": "/blog"
+        },
+        {
+          "verb": "GET",
+          "path": "/blog/contents/:id/edit",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 41,
+          "controller": "ContentController",
+          "action": "edit",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser",
+          "scopePath": "/blog"
+        },
+        {
+          "verb": "PATCH",
+          "path": "/blog/contents/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 41,
+          "controller": "ContentController",
+          "action": "update",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser",
+          "scopePath": "/blog"
+        },
+        {
+          "verb": "PUT",
+          "path": "/blog/contents/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 41,
+          "controller": "ContentController",
+          "action": "update",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser",
+          "scopePath": "/blog"
+        },
+        {
+          "verb": "DELETE",
+          "path": "/blog/contents/:id",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 41,
+          "controller": "ContentController",
+          "action": "delete",
+          "helperBase": "content",
+          "params": [
+            "id"
+          ],
+          "isResource": true,
+          "pipeline": "browser",
+          "scopePath": "/blog"
+        },
+        {
+          "verb": "FORWARD",
+          "path": "/dev/mailbox",
+          "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex",
+          "line": 62,
+          "forwardTo": "Plug.Swoosh.MailboxPreview",
+          "helperBase": "mailbox",
+          "params": [],
+          "isResource": false,
+          "pipeline": "browser",
+          "scopePath": "/dev"
+        }
+      ],
+      "fileHashes": {
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\router.ex": "93256259d7e38719ad8cfaa9ad0d6a1273adf133"
+      },
+      "workspaceRoot": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix"
+    },
+    "controllers": {
+      "rendersByFile": [
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\post_controller.ex",
+          []
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_controller.ex",
+          [
+            {
+              "controllerModule": "BelajarPhoenixWeb.PageController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_controller.ex",
+              "action": "home",
+              "templateName": "home",
+              "assigns": [],
+              "assignsWithTypes": [],
+              "actionBody": "  def home(conn, _params) do\n    render(conn, :home)\n  end",
+              "line": 5,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\home.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.PageController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_controller.ex",
+              "action": "index",
+              "templateName": "index",
+              "assigns": [
+                "message"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "message",
+                  "variableName": "message"
+                }
+              ],
+              "actionBody": "  def index(conn, %{\"message\" => message}) do\n    render(conn, :index, message: message)\n  end",
+              "line": 9,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\index.html.heex"
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\auth_controller.ex",
+          []
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+          [
+            {
+              "controllerModule": "BelajarPhoenixWeb.ContentController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+              "action": "index",
+              "templateName": "index",
+              "assigns": [
+                "contents"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "contents",
+                  "variableName": "contents",
+                  "typeInfo": {
+                    "kind": "list",
+                    "innerType": {
+                      "kind": "struct",
+                      "module": "Blog.Content"
+                    }
+                  }
+                }
+              ],
+              "actionBody": "  def index(conn, _params) do\n    contents = Blog.list_contents()\n    render(conn, :index, contents: contents)\n  end",
+              "line": 9,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\index.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.ContentController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+              "action": "new",
+              "templateName": "new",
+              "assigns": [
+                "changeset"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "changeset",
+                  "variableName": "changeset",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "Content"
+                  }
+                }
+              ],
+              "actionBody": "  def new(conn, _params) do\n    changeset = Blog.change_content(%Content{})\n    render(conn, :new, changeset: changeset)\n  end",
+              "line": 14,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.ContentController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+              "action": "create",
+              "templateName": "new",
+              "assigns": [
+                "changeset"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "changeset",
+                  "variableName": "changeset"
+                }
+              ],
+              "actionBody": "  def create(conn, %{\"content\" => content_params}) do\n    case Blog.create_content(content_params) do\n      {:ok, content} ->\n        conn\n        |> put_flash(:info, \"Content created successfully.\")\n        |> redirect(to: ~p\"/contents/#{content}\")\n\n      {:error, %Ecto.Changeset{} = changeset} ->\n        render(conn, :new, changeset: changeset)\n    end\n  end",
+              "line": 25,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.ContentController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+              "action": "show",
+              "templateName": "show",
+              "assigns": [
+                "content"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "content",
+                  "variableName": "content",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "Blog.Content"
+                  }
+                }
+              ],
+              "actionBody": "  def show(conn, %{\"id\" => id}) do\n    content = Blog.get_content!(id)\n    case Blog.update_content(content, %{views: content.views + 1}) do\n      {:ok, content} -> :ok\n        render(conn, :show, content: content)\n      {:error, _changeset} -> :ok\n        render(conn, :show, content: content)\n    end\n  end",
+              "line": 33,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.ContentController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+              "action": "show",
+              "templateName": "show",
+              "assigns": [
+                "content"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "content",
+                  "variableName": "content",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "Blog.Content"
+                  }
+                }
+              ],
+              "actionBody": "  def show(conn, %{\"id\" => id}) do\n    content = Blog.get_content!(id)\n    case Blog.update_content(content, %{views: content.views + 1}) do\n      {:ok, content} -> :ok\n        render(conn, :show, content: content)\n      {:error, _changeset} -> :ok\n        render(conn, :show, content: content)\n    end\n  end",
+              "line": 35,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.ContentController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+              "action": "edit",
+              "templateName": "edit",
+              "assigns": [
+                "content",
+                "changeset"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "content",
+                  "variableName": "content",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "Blog.Content"
+                  }
+                },
+                {
+                  "name": "changeset",
+                  "variableName": "changeset",
+                  "typeInfo": {
+                    "kind": "changeset",
+                    "module": "Ecto.Changeset"
+                  }
+                }
+              ],
+              "actionBody": "  def edit(conn, %{\"id\" => id}) do\n    content = Blog.get_content!(id)\n    changeset = Blog.change_content(content)\n    render(conn, :edit, content: content, changeset: changeset)\n  end",
+              "line": 42,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.ContentController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+              "action": "update",
+              "templateName": "edit",
+              "assigns": [
+                "content",
+                "changeset"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "content",
+                  "variableName": "content",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "Blog.Content"
+                  }
+                },
+                {
+                  "name": "changeset",
+                  "variableName": "changeset"
+                }
+              ],
+              "actionBody": "  def update(conn, %{\"id\" => id, \"content\" => content_params}) do\n    content = Blog.get_content!(id)\n\n    case Blog.update_content(content, content_params) do\n      {:ok, content} ->\n        conn\n        |> put_flash(:info, \"Content updated successfully.\")\n        |> redirect(to: ~p\"/contents/#{content}\")\n\n      {:error, %Ecto.Changeset{} = changeset} ->\n        render(conn, :edit, content: content, changeset: changeset)\n    end\n  end",
+              "line": 55,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex"
+            }
+          ]
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+          [
+            {
+              "controllerModule": "BelajarPhoenixWeb.UserController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+              "action": "index",
+              "templateName": "index",
+              "assigns": [
+                "users"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "users",
+                  "variableName": "users",
+                  "typeInfo": {
+                    "kind": "list",
+                    "innerType": {
+                      "kind": "struct",
+                      "module": "Accounts.User"
+                    }
+                  }
+                }
+              ],
+              "actionBody": "  def index(conn, _params) do\n    users = Accounts.list_users()\n    render(conn, :index, users: users)\n  end",
+              "line": 9,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\index.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.UserController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+              "action": "new",
+              "templateName": "new",
+              "assigns": [
+                "changeset"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "changeset",
+                  "variableName": "changeset",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "User"
+                  }
+                }
+              ],
+              "actionBody": "  def new(conn, _params) do\n    changeset = Accounts.change_user(%User{})\n    render(conn, :new, changeset: changeset)\n  end",
+              "line": 14,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.UserController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+              "action": "create",
+              "templateName": "new",
+              "assigns": [
+                "changeset"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "changeset",
+                  "variableName": "changeset"
+                }
+              ],
+              "actionBody": "  def create(conn, %{\"user\" => user_params}) do\n    case Accounts.create_user(user_params) do\n      {:ok, user} ->\n        conn\n        |> put_flash(:info, \"User created successfully.\")\n        |> redirect(to: ~p\"/users/#{user}\")\n\n      {:error, %Ecto.Changeset{} = changeset} ->\n        render(conn, :new, changeset: changeset)\n    end\n  end",
+              "line": 25,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.UserController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+              "action": "show",
+              "templateName": "show",
+              "assigns": [
+                "user"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "user",
+                  "variableName": "user",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "Accounts.User"
+                  }
+                }
+              ],
+              "actionBody": "  def show(conn, %{\"id\" => id}) do\n    user = Accounts.get_user!(id)\n    render(conn, :show, user: user)\n  end",
+              "line": 31,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\show.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.UserController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+              "action": "edit",
+              "templateName": "edit",
+              "assigns": [
+                "user",
+                "changeset"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "user",
+                  "variableName": "user",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "Accounts.User"
+                  }
+                },
+                {
+                  "name": "changeset",
+                  "variableName": "changeset",
+                  "typeInfo": {
+                    "kind": "changeset",
+                    "module": "Ecto.Changeset"
+                  }
+                }
+              ],
+              "actionBody": "  def edit(conn, %{\"id\" => id}) do\n    user = Accounts.get_user!(id)\n    changeset = Accounts.change_user(user)\n    render(conn, :edit, user: user, changeset: changeset)\n  end",
+              "line": 37,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex"
+            },
+            {
+              "controllerModule": "BelajarPhoenixWeb.UserController",
+              "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+              "action": "update",
+              "templateName": "edit",
+              "assigns": [
+                "user",
+                "changeset"
+              ],
+              "assignsWithTypes": [
+                {
+                  "name": "user",
+                  "variableName": "user",
+                  "typeInfo": {
+                    "kind": "struct",
+                    "module": "Accounts.User"
+                  }
+                },
+                {
+                  "name": "changeset",
+                  "variableName": "changeset"
+                }
+              ],
+              "actionBody": "  def update(conn, %{\"id\" => id, \"user\" => user_params}) do\n    user = Accounts.get_user!(id)\n\n    case Accounts.update_user(user, user_params) do\n      {:ok, user} ->\n        conn\n        |> put_flash(:info, \"User updated successfully.\")\n        |> redirect(to: ~p\"/users/#{user}\")\n\n      {:error, %Ecto.Changeset{} = changeset} ->\n        render(conn, :edit, user: user, changeset: changeset)\n    end\n  end",
+              "line": 50,
+              "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex"
+            }
+          ]
+        ]
+      ],
+      "templateSummaries": [
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\home.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\home.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.PageController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_controller.ex",
+                "action": "home",
+                "templateName": "home",
+                "assigns": [],
+                "assignsWithTypes": [],
+                "actionBody": "  def home(conn, _params) do\n    render(conn, :home)\n  end",
+                "line": 5,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\home.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\index.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\index.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.PageController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_controller.ex",
+                "action": "index",
+                "templateName": "index",
+                "assigns": [
+                  "message"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "message",
+                    "variableName": "message"
+                  }
+                ],
+                "actionBody": "  def index(conn, %{\"message\" => message}) do\n    render(conn, :index, message: message)\n  end",
+                "line": 9,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\index.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\index.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\index.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.ContentController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+                "action": "index",
+                "templateName": "index",
+                "assigns": [
+                  "contents"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "contents",
+                    "variableName": "contents",
+                    "typeInfo": {
+                      "kind": "list",
+                      "innerType": {
+                        "kind": "struct",
+                        "module": "Blog.Content"
+                      }
+                    }
+                  }
+                ],
+                "actionBody": "  def index(conn, _params) do\n    contents = Blog.list_contents()\n    render(conn, :index, contents: contents)\n  end",
+                "line": 9,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\index.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.ContentController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+                "action": "new",
+                "templateName": "new",
+                "assigns": [
+                  "changeset"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "changeset",
+                    "variableName": "changeset",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "Content"
+                    }
+                  }
+                ],
+                "actionBody": "  def new(conn, _params) do\n    changeset = Blog.change_content(%Content{})\n    render(conn, :new, changeset: changeset)\n  end",
+                "line": 14,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex"
+              },
+              {
+                "controllerModule": "BelajarPhoenixWeb.ContentController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+                "action": "create",
+                "templateName": "new",
+                "assigns": [
+                  "changeset"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "changeset",
+                    "variableName": "changeset"
+                  }
+                ],
+                "actionBody": "  def create(conn, %{\"content\" => content_params}) do\n    case Blog.create_content(content_params) do\n      {:ok, content} ->\n        conn\n        |> put_flash(:info, \"Content created successfully.\")\n        |> redirect(to: ~p\"/contents/#{content}\")\n\n      {:error, %Ecto.Changeset{} = changeset} ->\n        render(conn, :new, changeset: changeset)\n    end\n  end",
+                "line": 25,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.ContentController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+                "action": "show",
+                "templateName": "show",
+                "assigns": [
+                  "content"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "content",
+                    "variableName": "content",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "Blog.Content"
+                    }
+                  }
+                ],
+                "actionBody": "  def show(conn, %{\"id\" => id}) do\n    content = Blog.get_content!(id)\n    case Blog.update_content(content, %{views: content.views + 1}) do\n      {:ok, content} -> :ok\n        render(conn, :show, content: content)\n      {:error, _changeset} -> :ok\n        render(conn, :show, content: content)\n    end\n  end",
+                "line": 33,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex"
+              },
+              {
+                "controllerModule": "BelajarPhoenixWeb.ContentController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+                "action": "show",
+                "templateName": "show",
+                "assigns": [
+                  "content"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "content",
+                    "variableName": "content",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "Blog.Content"
+                    }
+                  }
+                ],
+                "actionBody": "  def show(conn, %{\"id\" => id}) do\n    content = Blog.get_content!(id)\n    case Blog.update_content(content, %{views: content.views + 1}) do\n      {:ok, content} -> :ok\n        render(conn, :show, content: content)\n      {:error, _changeset} -> :ok\n        render(conn, :show, content: content)\n    end\n  end",
+                "line": 35,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.ContentController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+                "action": "edit",
+                "templateName": "edit",
+                "assigns": [
+                  "content",
+                  "changeset"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "content",
+                    "variableName": "content",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "Blog.Content"
+                    }
+                  },
+                  {
+                    "name": "changeset",
+                    "variableName": "changeset",
+                    "typeInfo": {
+                      "kind": "changeset",
+                      "module": "Ecto.Changeset"
+                    }
+                  }
+                ],
+                "actionBody": "  def edit(conn, %{\"id\" => id}) do\n    content = Blog.get_content!(id)\n    changeset = Blog.change_content(content)\n    render(conn, :edit, content: content, changeset: changeset)\n  end",
+                "line": 42,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex"
+              },
+              {
+                "controllerModule": "BelajarPhoenixWeb.ContentController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex",
+                "action": "update",
+                "templateName": "edit",
+                "assigns": [
+                  "content",
+                  "changeset"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "content",
+                    "variableName": "content",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "Blog.Content"
+                    }
+                  },
+                  {
+                    "name": "changeset",
+                    "variableName": "changeset"
+                  }
+                ],
+                "actionBody": "  def update(conn, %{\"id\" => id, \"content\" => content_params}) do\n    content = Blog.get_content!(id)\n\n    case Blog.update_content(content, content_params) do\n      {:ok, content} ->\n        conn\n        |> put_flash(:info, \"Content updated successfully.\")\n        |> redirect(to: ~p\"/contents/#{content}\")\n\n      {:error, %Ecto.Changeset{} = changeset} ->\n        render(conn, :edit, content: content, changeset: changeset)\n    end\n  end",
+                "line": 55,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\index.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\index.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.UserController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+                "action": "index",
+                "templateName": "index",
+                "assigns": [
+                  "users"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "users",
+                    "variableName": "users",
+                    "typeInfo": {
+                      "kind": "list",
+                      "innerType": {
+                        "kind": "struct",
+                        "module": "Accounts.User"
+                      }
+                    }
+                  }
+                ],
+                "actionBody": "  def index(conn, _params) do\n    users = Accounts.list_users()\n    render(conn, :index, users: users)\n  end",
+                "line": 9,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\index.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.UserController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+                "action": "new",
+                "templateName": "new",
+                "assigns": [
+                  "changeset"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "changeset",
+                    "variableName": "changeset",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "User"
+                    }
+                  }
+                ],
+                "actionBody": "  def new(conn, _params) do\n    changeset = Accounts.change_user(%User{})\n    render(conn, :new, changeset: changeset)\n  end",
+                "line": 14,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex"
+              },
+              {
+                "controllerModule": "BelajarPhoenixWeb.UserController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+                "action": "create",
+                "templateName": "new",
+                "assigns": [
+                  "changeset"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "changeset",
+                    "variableName": "changeset"
+                  }
+                ],
+                "actionBody": "  def create(conn, %{\"user\" => user_params}) do\n    case Accounts.create_user(user_params) do\n      {:ok, user} ->\n        conn\n        |> put_flash(:info, \"User created successfully.\")\n        |> redirect(to: ~p\"/users/#{user}\")\n\n      {:error, %Ecto.Changeset{} = changeset} ->\n        render(conn, :new, changeset: changeset)\n    end\n  end",
+                "line": 25,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\show.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\show.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.UserController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+                "action": "show",
+                "templateName": "show",
+                "assigns": [
+                  "user"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "user",
+                    "variableName": "user",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "Accounts.User"
+                    }
+                  }
+                ],
+                "actionBody": "  def show(conn, %{\"id\" => id}) do\n    user = Accounts.get_user!(id)\n    render(conn, :show, user: user)\n  end",
+                "line": 31,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\show.html.heex"
+              }
+            ]
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex",
+          {
+            "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex",
+            "assignSources": {},
+            "controllers": [
+              {
+                "controllerModule": "BelajarPhoenixWeb.UserController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+                "action": "edit",
+                "templateName": "edit",
+                "assigns": [
+                  "user",
+                  "changeset"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "user",
+                    "variableName": "user",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "Accounts.User"
+                    }
+                  },
+                  {
+                    "name": "changeset",
+                    "variableName": "changeset",
+                    "typeInfo": {
+                      "kind": "changeset",
+                      "module": "Ecto.Changeset"
+                    }
+                  }
+                ],
+                "actionBody": "  def edit(conn, %{\"id\" => id}) do\n    user = Accounts.get_user!(id)\n    changeset = Accounts.change_user(user)\n    render(conn, :edit, user: user, changeset: changeset)\n  end",
+                "line": 37,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex"
+              },
+              {
+                "controllerModule": "BelajarPhoenixWeb.UserController",
+                "controllerFile": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex",
+                "action": "update",
+                "templateName": "edit",
+                "assigns": [
+                  "user",
+                  "changeset"
+                ],
+                "assignsWithTypes": [
+                  {
+                    "name": "user",
+                    "variableName": "user",
+                    "typeInfo": {
+                      "kind": "struct",
+                      "module": "Accounts.User"
+                    }
+                  },
+                  {
+                    "name": "changeset",
+                    "variableName": "changeset"
+                  }
+                ],
+                "actionBody": "  def update(conn, %{\"id\" => id, \"user\" => user_params}) do\n    user = Accounts.get_user!(id)\n\n    case Accounts.update_user(user, user_params) do\n      {:ok, user} ->\n        conn\n        |> put_flash(:info, \"User updated successfully.\")\n        |> redirect(to: ~p\"/users/#{user}\")\n\n      {:error, %Ecto.Changeset{} = changeset} ->\n        render(conn, :edit, user: user, changeset: changeset)\n    end\n  end",
+                "line": 50,
+                "templatePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex"
+              }
+            ]
+          }
+        ]
+      ],
+      "fileHashes": {
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\post_controller.ex": "75a1c230f9648cf38ebec00db56a217c79fb159d",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_controller.ex": "5bcf8c0da1aada8e1ec74636696d0e9e0af15d89",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\auth_controller.ex": "397a729758e95f9c2708d2fc90129bfb5c7aa5fb",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_controller.ex": "2d5c4e765d2708eaac5ecdc16607f0ecd000dca7",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_controller.ex": "ec2c158a0f0eb00c79b4a7e7317ac6c20c7547bc"
+      },
+      "workspaceRoot": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix"
+    },
+    "templates": {
+      "templatesByModule": [
+        [
+          "BelajarPhoenixWeb.UserHTML",
+          [
+            {
+              "moduleName": "BelajarPhoenixWeb.UserHTML",
+              "name": "user_form",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\user_form.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.UserHTML",
+              "name": "edit",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.UserHTML",
+              "name": "index",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\index.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.UserHTML",
+              "name": "new",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.UserHTML",
+              "name": "show",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\show.html.heex"
+            }
+          ]
+        ],
+        [
+          "BelajarPhoenixWeb.ContentHTML",
+          [
+            {
+              "moduleName": "BelajarPhoenixWeb.ContentHTML",
+              "name": "content_form",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\content_form.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.ContentHTML",
+              "name": "edit",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.ContentHTML",
+              "name": "index",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\index.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.ContentHTML",
+              "name": "new",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.ContentHTML",
+              "name": "show",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex"
+            }
+          ]
+        ],
+        [
+          "BelajarPhoenixWeb.PageHTML",
+          [
+            {
+              "moduleName": "BelajarPhoenixWeb.PageHTML",
+              "name": "home",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\home.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.PageHTML",
+              "name": "index",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\index.html.heex"
+            },
+            {
+              "moduleName": "BelajarPhoenixWeb.PageHTML",
+              "name": "kepala",
+              "format": "html",
+              "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html.ex#kepala"
+            }
+          ]
+        ]
+      ],
+      "templatesByPath": [
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\user_form.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.UserHTML",
+            "name": "user_form",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\user_form.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.UserHTML",
+            "name": "edit",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\edit.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\index.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.UserHTML",
+            "name": "index",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\index.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.UserHTML",
+            "name": "new",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\new.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\show.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.UserHTML",
+            "name": "show",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html\\show.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\content_form.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.ContentHTML",
+            "name": "content_form",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\content_form.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.ContentHTML",
+            "name": "edit",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\edit.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\index.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.ContentHTML",
+            "name": "index",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\index.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.ContentHTML",
+            "name": "new",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\new.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.ContentHTML",
+            "name": "show",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html\\show.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\home.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.PageHTML",
+            "name": "home",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\home.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\index.html.heex",
+          {
+            "moduleName": "BelajarPhoenixWeb.PageHTML",
+            "name": "index",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html\\index.html.heex"
+          }
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html.ex#kepala",
+          {
+            "moduleName": "BelajarPhoenixWeb.PageHTML",
+            "name": "kepala",
+            "format": "html",
+            "filePath": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html.ex#kepala"
+          }
+        ]
+      ],
+      "moduleByFile": [
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html.ex",
+          "BelajarPhoenixWeb.UserHTML"
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html.ex",
+          "BelajarPhoenixWeb.ContentHTML"
+        ],
+        [
+          "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html.ex",
+          "BelajarPhoenixWeb.PageHTML"
+        ]
+      ],
+      "fileHashes": {
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\user_html.ex": "dbe6a75f9499f2cbd94a1afeaf1ad2a378e87a90",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\content_html.ex": "992d7f7e7100bb5cc8f9bad817bc8284f21d0053",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\controllers\\page_html.ex": "b83765df5815dd00c79741bf2de2d1523b5108cf"
+      },
+      "workspaceRoot": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix"
+    },
+    "liveview": {
+      "liveViews": [],
+      "fileHashes": {
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\index.ex": "42e4cb0b01b7d3dd9dc94bfc121471e302627428",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\form.ex": "3091ac624455ecc8e9ccb2e820b5cbec4635a0f1",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\post_live\\show.ex": "338e7b3f65eb2cceb7298c92fd1c2a567965aea1",
+        "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix\\lib\\belajar_phoenix_web\\live\\thermostat_live.ex": "79a0a49157eb9337461b5c083b0d7de7024984be"
+      },
+      "workspaceRoot": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\maulana\\belajar_phoenix"
+    }
+  },
+  "fileHashes": {}
+}

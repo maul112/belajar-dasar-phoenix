@@ -1,0 +1,31 @@
+<div class="flex justify-center items-center min-h-[50vh]">
+    <div class="card w-96 bg-base-100 shadow-xl border border-base-300">
+    <div class="card-body items-center text-center">
+        <h2 class="card-title text-gray-500 uppercase tracking-widest text-sm">Pantau Suhu Putin</h2>
+
+        <div class="stats shadow my-6">
+        <div class="stat">
+            <div class="stat-title">Current Temp</div>
+            <div class="stat-value text-primary text-6xl">{@temperature}°F</div>
+            <div class="stat-desc">My Living Room</div>
+        </div>
+        </div>
+
+        <div class="card-actions justify-center gap-4">
+        <button
+            phx-click="dec_temperature"
+            class="btn btn-circle btn-outline btn-error"
+        >
+            <span class="text-2xl">−</span>
+        </button>
+
+        <button
+            phx-click="inc_temperature"
+            class="btn btn-circle btn-primary shadow-lg"
+        >
+            <span class="text-2xl">+</span>
+        </button>
+        </div>
+    </div>
+    </div>
+</div>

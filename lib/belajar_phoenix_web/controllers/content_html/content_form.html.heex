@@ -1,0 +1,10 @@
+<.form :let={f} for={@changeset} action={@action}>
+  <.input field={f[:title]} type="text" label="Title" />
+  <.input field={f[:body]} type="textarea" label="Body" />
+  <.input field={f[:views]} type="text" label="Views" readonly value={0} />
+  <.input field={f[:category_id]} type="select" label="Category" options={list_category_opt(@changeset)} />
+  <footer>
+    <.button variant="primary">Save Content</.button>
+    <.button :if={@return_to} href={@return_to}>Cancel</.button>
+  </footer>
+</.form>

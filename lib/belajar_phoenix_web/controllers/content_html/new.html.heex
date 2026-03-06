@@ -1,0 +1,8 @@
+<Layouts.app flash={@flash}>
+  <.header>
+    New Content
+    <:subtitle>Use this form to manage content records in your database.</:subtitle>
+  </.header>
+
+  <.content_form changeset={@changeset} action={~p"/blog/contents"} return_to={~p"/blog/contents"} />
+</Layouts.app>
